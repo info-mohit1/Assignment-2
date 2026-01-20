@@ -1,0 +1,38 @@
+/* --- External Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* --- Tailwind Configuration --- */
+@import "tailwindcss";
+
+@theme {
+  --color-clifford: #da373d;
+  --breakpoint-md: 576px;
+  --breakpoint-lg: 992px;
+}
+
+/* --- Base Global Styles --- */
+* {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  box-sizing: border-box;
+}
+
+/* --- Gradient Animation Utility --- */
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradientFlow 3s linear infinite;
+}
+
+/* --- Keyframe Definitions --- */
+@keyframes gradientFlow {
+  0% { 
+    background-position: 0% 50%;
+  }
+  50% { 
+    background-position: 100% 50%;
+  }
+  100% { 
+    background-position: 200% 50%;
+  }
+}
